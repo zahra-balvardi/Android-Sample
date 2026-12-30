@@ -27,3 +27,50 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+
+# Compiled files
+*.class
+*.jar
+*.war
+*.ear
+
+# Build directories
+target/
+build/
+
+# Gradle
+.gradle/
+.gradle-cache/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Kotlin
+.kotlin/
+
+# Logs
+*.log
+
+# OS generated files
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.bak
+
+# Environment and local configuration
+.env
+.env.*
+!.env.example
+
+# Secrets and credentials
+*.pem
+*.key
+secrets/
